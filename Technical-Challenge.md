@@ -73,20 +73,24 @@ The following denotes the AWS deployed endpoint security
 ![appsec](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-app-sec.png)
 
 **AWS Security Specific Tech Stack Selection:**
+As shown previously, the following AWS services are used to aid in the security of the SaaS solution.
+Whilst these would not be available to on-premise customers, they absolutely should be utilised for the AWS SaaS solution. The combination of the services when used create a powerful security backbone for the solution - which would take significant time/effort to reproduce otherwise.
+
 ![secaws](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-sec.png)
-* AWS Security Center
+**Stack:**
+* **AWS Security Center** - 
   * rationale
-* AWS Guard Duty 
+* **AWS Guard Duty** - 
   * rationale
-* AWS Shield
+* **AWS Shield** -
   * 
-* AWS WAF
+* **AWS WAF** -
   * 
-* AWS VPC 
+* **AWS VPC** 
   * Internal network isolation
 
 **Other:**
-* (Hashicorp) Vault
+* **(Hashicorp) Vault** - 
   * 
 
 
