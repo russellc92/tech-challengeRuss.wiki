@@ -9,9 +9,11 @@ Considerations have been made to accommodate on-premise deployments, whilst main
 The following shows, at a very high level, the design approach taken:
 
 **SaaS AWS Deployment**
+
 ![hldcloud](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-cloud.png)
 
 **On-premise Deployment**
+
 ![hldop](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-op.png)
 
 Crucially, components and services used between these two design approaches were selected to minimise/eliminate duplication of infrastructure/solution configuration and code to accommodate the deployment environment. 
@@ -27,9 +29,11 @@ _SaaS Specific: _
 The solution utilises Kubernetes.....
 
 **SaaS AWS Deployment**
+
 ![hldeks](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-eks.png)
 
 **On-premise Deployment**
+
 ![hldk8s](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-k8s.png)
 
 **Tech Stack Selection:**
