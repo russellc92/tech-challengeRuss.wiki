@@ -77,21 +77,22 @@ As shown previously, the following AWS services are used to aid in the security 
 Whilst these would not be available to on-premise customers, they absolutely should be utilised for the AWS SaaS solution. The combination of the services when used create a powerful security backbone for the solution - which would take significant time/effort to reproduce otherwise.
 
 ![secaws](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-sec.png)
+
 **Stack:**
 * **AWS Security Center** - 
   * rationale
 * **AWS Guard Duty** - 
   * rationale
-* **AWS Shield** -
+* **AWS Shield** - 
   * 
-* **AWS WAF** -
+* **AWS WAF** - 
   * 
 * **AWS VPC** 
   * Internal network isolation
 
 **Other:**
-* **(Hashicorp) Vault** - 
-  * 
+* **(Hashicorp) Vault** - ad
+  * ASD
 
 
 ***
