@@ -24,28 +24,31 @@ As a result, there is only one repository for the solution, and different versio
 
 **Tech Stack Selection:**
 The following lists the tech selected, purpose and rationale.
-* **Kubernetes** -  Container orchestration and deployment
-  * rationale
 
-SaaS Specific:
-* **AWS Cloud** - Platform host - AA specified.
-  * rationale
+**SaaS Specific:**
+* **AWS Cloud** - Platform host 
+  * Initial Cloud offering selected
 * **AWS Elastic Kubernetes Service (EKS)** - Container orchestration and deployment
-  * rationale
+  * Managed Kubernetes service. AWS Fargate flavour is optional here. This will reduce the burden it takes to manage a Kubernetes cluster, whilst maintaining compatibility with on-premise deployments using Kubernetes. Provides automatic scaling of services with the ability for custom deployments (e.g. blue/green). 
 * **AWS RDS (PostgreSQL)** - Relational database
-  * rationale
+  * Database to hold various service generate data including users of the product
 * **AWS Elastic File System (EFS)** - File system storage
-  * rationale
+  * File system to store the underlying data from Prometheus and InfluxDB
 * **(AWS Managed) Prometheus** - Solution monitoring
-  * rationale
+  * To monitor the running services for faults, crashes or errors
 * **(AWS Managed) Granafa** - Visualisation tooling  
-  * rationale
+  * Visualise Prometheus metrics and other necessary datastores
 * **(AWS Managed) RabbitMQ** - (MQTT) Message-broker
-  * rationale
+  * Allows for IoT devices to publish messages to, and receive messages from.
 * **AWS GuardDuty** - see "Security View - HLD" section below
 * **AWS Security Hub** - ^
 * **AWS Shield** - ^
 * **AWS Web Application Firewall (WAF)** - ^
+
+**On-Premise Specific**
+All applications chosen here (e.g. Kubernetes, PostgreSQL & RabbitMQ) maintain platform agnostic requirements and allow for cloud/on-premise deployments from one code-base
+
+Customer is responsible for platform security - it would be impossible to provide this type of security for all the various types of platforms that exist.
 
 ***
 
@@ -62,10 +65,20 @@ The solution utilises Kubernetes.....
 
 **Tech Stack Selection:**
 * **InfluxDB** - Time series database 
-  * ratoinale
+  * Platform Agnostic
+  * Stores data from IoT devices in time series format
 * **Loki** - 
-  * rationale
+  * Platform Agnostic
+  * Used to aggregate logs from Kubernetes hosted applications.
 * **Vault** - see "Security View - HLD" section below
+* **Prometheus** - Solution monitoring
+  * Platform Agnostic
+  * (optional) if required, to replace AWS Managed Prometheus
+  * To monitor the running services for faults, crashes or errors
+* **Grafana** - 
+  * Platform Agnostic
+  * (optional) if required, to replace AWS Managed Grafana
+  * Visualise Prometheus metrics and other necessary datastores
 
 ***
 
@@ -94,7 +107,9 @@ Whilst these would not be available to on-premise customers, they absolutely sho
 
 **Other:**
 * **(Hashicorp) Vault** - ad
+  * Platform Agnostic
   * rationale
+  
 
 ***
 
