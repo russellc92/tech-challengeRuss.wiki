@@ -27,6 +27,8 @@ The following lists the tech selected, purpose and rationale.
 _SaaS Specific: _
 * AWS Cloud
 
+***
+
 ## Service Orchestration View
 The solution utilises Kubernetes.....
 
@@ -42,9 +44,14 @@ The solution utilises Kubernetes.....
 * Vault
 * Loki
 
+***
+
 ## Security View - HLD
 
 Security Specific Tech Stack Selection:
 * AWS Security Center
 * AWS Guard Duty 
 * 
+
+
+***
