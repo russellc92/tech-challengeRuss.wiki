@@ -6,9 +6,21 @@ Solution overview, High Level Design (HLD) and tech stack selection.
 
 Considerations have been made to accommodate on-premise deployments, whilst maintaining a cloud-native approach for AWS deployments to run as a SaaS solution.
 
+The following shows, at a very high level, the design approach taken:
+
+**SaaS AWS Deployment**
 
 
-Tech Stack Selection:
+**On-premise Deployment**
+
+
+Crucially, components and services used between these two design approaches were selected to minimise/eliminate duplication of infrastructure/solution configuration and code to accommodate the deployment environment. 
+As a result, there is only one repository for the solution, and different versions of the solution are not required to achieve agnostic deployments.
+
+
+**Tech Stack Selection:**
+* Kube
+_SaaS Specific: _
 * AWS Cloud
 
 
