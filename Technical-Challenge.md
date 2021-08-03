@@ -24,17 +24,18 @@ As a result, there is only one repository for the solution, and different versio
 The following lists the tech selected, purpose and rationale.
 * Kube
 
-_SaaS Specific: _
+SaaS Specific:
 * **AWS Cloud** - Platform host - AA specified.
-* AWS Elastic Kubernetes Service (EKS) -
-* AWS RDS (PostgreSQL) - 
-* AWS Elastic File System (EFS) -
-* (AWS Managed) Prometheus
-* (AWS Grafana) Prometheus
-* AWS GuardDuty - 
-* AWS Security Hub - 
-* AWS Shield - 
-* AWS Web Application Firewall (WAF) - 
+* **AWS Elastic Kubernetes Service (EKS)** - Container orchestration and deployment - 
+* **AWS RDS (PostgreSQL)** - Relational database - 
+* **AWS Elastic File System (EFS)** - File system storage - 
+* **(AWS Managed) Prometheus** - Solution monitoring - 
+* **(AWS Managed) Granafa** - Visualisation tooling - 
+* **(AWS Managed) RabbitMQ** - (MQTT) Message-broker - 
+* **AWS GuardDuty** - see "Security View - HLD" section below
+* **AWS Security Hub** - ^
+* **AWS Shield** - ^
+* **AWS Web Application Firewall (WAF)** - ^
 
 ***
 
