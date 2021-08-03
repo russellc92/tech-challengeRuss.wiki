@@ -89,3 +89,8 @@ The following denotes the AWS deployed endpoint security
 
 
 ***
+
+# Other aspects to cover in future
+* Risk
+* Implementation View
+* Deployment View
