@@ -28,11 +28,11 @@ _SaaS Specific: _
 ## Service Orchestration View
 The solution utilises Kubernetes.....
 
-**SaaS AWS Deployment**
+**SaaS AWS EKS Deployment**
 
 ![hldeks](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-eks.png)
 
-**On-premise Deployment**
+**On-premise Kubernetes Deployment**
 
 ![hldk8s](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-k8s.png)
 
