@@ -26,7 +26,7 @@ The following lists the tech selected, purpose and rationale.
 
 _SaaS Specific: _
 * AWS Cloud - Platform host 
-- AA specified.
+AA specified.
 * AWS Elastic Kubernetes Service (EKS) -
 * AWS RDS (PostgreSQL) - 
 * AWS Elastic File System (EFS) -
