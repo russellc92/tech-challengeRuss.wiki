@@ -22,7 +22,8 @@ As a result, there is only one repository for the solution, and different versio
 
 **Tech Stack Selection:**
 The following lists the tech selected, purpose and rationale.
-* Kube
+* **Kubernetes** -  Container orchestration and deployment - 
+* * SAD
 
 SaaS Specific:
 * **AWS Cloud** - Platform host - AA specified.
