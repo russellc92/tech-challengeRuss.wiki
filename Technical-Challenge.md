@@ -22,17 +22,24 @@ As a result, there is only one repository for the solution, and different versio
 
 **Tech Stack Selection:**
 The following lists the tech selected, purpose and rationale.
-* **Kubernetes** -  Container orchestration and deployment - 
-* * SAD
+* **Kubernetes** -  Container orchestration and deployment
+  * rationale
 
 SaaS Specific:
 * **AWS Cloud** - Platform host - AA specified.
-* **AWS Elastic Kubernetes Service (EKS)** - Container orchestration and deployment - 
-* **AWS RDS (PostgreSQL)** - Relational database - 
-* **AWS Elastic File System (EFS)** - File system storage - 
-* **(AWS Managed) Prometheus** - Solution monitoring - 
-* **(AWS Managed) Granafa** - Visualisation tooling - 
-* **(AWS Managed) RabbitMQ** - (MQTT) Message-broker - 
+  * rationale
+* **AWS Elastic Kubernetes Service (EKS)** - Container orchestration and deployment
+  * rationale
+* **AWS RDS (PostgreSQL)** - Relational database
+  * rationale
+* **AWS Elastic File System (EFS)** - File system storage
+  * rationale
+* **(AWS Managed) Prometheus** - Solution monitoring
+  * rationale
+* **(AWS Managed) Granafa** - Visualisation tooling  
+  * rationale
+* **(AWS Managed) RabbitMQ** - (MQTT) Message-broker
+  * rationale
 * **AWS GuardDuty** - see "Security View - HLD" section below
 * **AWS Security Hub** - ^
 * **AWS Shield** - ^
@@ -52,8 +59,9 @@ The solution utilises Kubernetes.....
 ![hldk8s](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-k8s.png)
 
 **Tech Stack Selection:**
-* Vault
+* Vault 
 * Loki
+  * rationale
 
 ***
 
@@ -61,8 +69,12 @@ The solution utilises Kubernetes.....
 
 Security Specific Tech Stack Selection:
 * AWS Security Center
+  * rationale
 * AWS Guard Duty 
-* 
+  * rationale
+* ssss
+
+* Vault
 
 
 ***
