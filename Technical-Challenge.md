@@ -9,7 +9,7 @@ Considerations have been made to accommodate on-premise deployments, whilst main
 The following shows, at a very high level, the design approach taken:
 
 **SaaS AWS Deployment**
-
+![hldcloud](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-cloud.png)
 
 **On-premise Deployment**
 
