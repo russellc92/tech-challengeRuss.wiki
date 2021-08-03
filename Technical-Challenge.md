@@ -61,9 +61,11 @@ The solution utilises Kubernetes.....
 ![hldk8s](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-k8s.png)
 
 **Tech Stack Selection:**
-* Vault - see "Security View - HLD" section below
-* Loki
+* **InfluxDB** - Time series database 
+  * ratoinale
+* **Loki** - 
   * rationale
+* **Vault** - see "Security View - HLD" section below
 
 ***
 
@@ -94,6 +96,15 @@ Whilst these would not be available to on-premise customers, they absolutely sho
 * **(Hashicorp) Vault** - ad
   * rationale
 
+***
+
+# Options
+
+For the AWS hosted solution the following services utilise the managed service offered by AWS to host the service:
+RabbitMQ, Prometheus and Grafana
+
+It is also possible to have these service hosted in the AWS EKS cluster, bringing closer parity to an on-premise deployment with Kubernetes.
+Using the managed service would help with solution build to start with, but consideration should be made as to whether EKS should be used from the get go.
 
 ***
 
