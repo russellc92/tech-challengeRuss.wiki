@@ -25,11 +25,21 @@ The following lists the tech selected, purpose and rationale.
 * Kube
 
 _SaaS Specific: _
-* AWS Cloud
+* AWS Cloud - Platform host 
+- AA specified.
+* AWS Elastic Kubernetes Service (EKS) -
+* AWS RDS (PostgreSQL) - 
+* AWS Elastic File System (EFS) -
+* (AWS Managed) Prometheus
+* (AWS Grafana) Prometheus
+* AWS GuardDuty - 
+* AWS Security Hub - 
+* AWS Shield - 
+* AWS Web Application Firewall (WAF) - 
 
 ***
 
-## Service Orchestration View
+## Service Orchestration & Deployment View
 The solution utilises Kubernetes.....
 
 **SaaS AWS EKS Deployment**
