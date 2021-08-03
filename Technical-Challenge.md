@@ -67,13 +67,17 @@ The solution utilises Kubernetes.....
 
 ## Security View - HLD
 
-Security Specific Tech Stack Selection:
+The following denotes the AWS deployed endpoint security 
+![appsec](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-app-sec.png)
+
+**AWS Security Specific Tech Stack Selection:**
 * AWS Security Center
   * rationale
 * AWS Guard Duty 
   * rationale
 * ssss
 
+**Other:**
 * Vault
 
 
