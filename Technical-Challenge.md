@@ -59,7 +59,7 @@ The solution utilises Kubernetes.....
 ![hldk8s](https://github.com/russellc92/tech-challengeRuss/blob/main/assets/AA-HLD-k8s.png)
 
 **Tech Stack Selection:**
-* Vault 
+* Vault - see "Security View - HLD" section below
 * Loki
   * rationale
 
