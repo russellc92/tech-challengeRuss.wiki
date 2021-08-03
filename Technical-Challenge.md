@@ -1,6 +1,8 @@
 # Full-stack / back-end / web dev – Technical challenge
 
-Solution overview, High Level Design (HLD) and tech stack selection.
+Solution overview, High Level Design (HLD) and tech stack selection.   
+
+
 
 ## "Birds Eye" View - HLD
 
