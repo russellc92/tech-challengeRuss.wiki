@@ -84,15 +84,15 @@ Whilst these would not be available to on-premise customers, they absolutely sho
 * **AWS Guard Duty** - 
   * rationale
 * **AWS Shield** - 
-  * 
+  * rationale
 * **AWS WAF** - 
-  * 
+  * rationale
 * **AWS VPC** 
   * Internal network isolation
 
 **Other:**
 * **(Hashicorp) Vault** - ad
-  * ASD
+  * rationale
 
 
 ***
